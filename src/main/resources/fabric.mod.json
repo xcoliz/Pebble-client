@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pebbleclient",
+  "version": "${version}",
+  "name": "Pebble Client",
+  "description": "A small client-side visuals mod: floating orbs that circle your player.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pebble.PebbleClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
